@@ -1,0 +1,1 @@
+cmd_/home/pi/embetronix_ldd/004_ioctl/ioctl_driver.mod := printf '%s\n'   ioctl_driver.o | awk '!x[$$0]++ { print("/home/pi/embetronix_ldd/004_ioctl/"$$0) }' > /home/pi/embetronix_ldd/004_ioctl/ioctl_driver.mod

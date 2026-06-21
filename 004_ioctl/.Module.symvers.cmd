@@ -1,0 +1,1 @@
+cmd_/home/pi/embetronix_ldd/004_ioctl/Module.symvers :=  sed 's/ko$$/o/'  /home/pi/embetronix_ldd/004_ioctl/modules.order | scripts/mod/modpost -m -a    -o /home/pi/embetronix_ldd/004_ioctl/Module.symvers -e -i Module.symvers -T - 

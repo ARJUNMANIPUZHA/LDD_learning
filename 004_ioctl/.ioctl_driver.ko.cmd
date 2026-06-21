@@ -1,0 +1,1 @@
+cmd_/home/pi/embetronix_ldd/004_ioctl/ioctl_driver.ko := ld -r -EL  -maarch64elf -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/pi/embetronix_ldd/004_ioctl/ioctl_driver.ko /home/pi/embetronix_ldd/004_ioctl/ioctl_driver.o /home/pi/embetronix_ldd/004_ioctl/ioctl_driver.mod.o;  true
